@@ -1,0 +1,30 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: white;
+    color: black;
+    box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu_header{
+    display: flex;
+    gap: 16px;
+}
+
+.menu_header a{
+    color: black;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.menu_header a:hover{
+    color: rgb(53, 53, 250);
+}
+
+.logo{
+    font-size: 10px;
+}
