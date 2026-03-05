@@ -1,0 +1,23 @@
+
+  
+.home {
+    min-height: 100vh;
+  
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.home h1 {
+    text-align: center;
+    margin: 40px;
+    color: #333;
+    font-size: 40px;
+}
+   
+   
+    
+.home p {
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
