@@ -38,6 +38,7 @@
 
 .form-contato {
   display: flex;
+  text-align: left;
   flex-direction: column;
   gap: 15px;
 }
